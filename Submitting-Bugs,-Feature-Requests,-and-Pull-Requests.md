@@ -23,9 +23,12 @@ Our bug tracker utilizes labels to help organize and identify issues.
 
 ### Common Labels
 * `bug `- Issues that are reproducible and confirmed. They will normally be closed when a pull-request that fixes them is merged.
-* `enhancement `- Issues that represent a requested enhancement. The comments are a great place to exchange ideas about the enhancement and how it could be implemented.
+* `enhancement `- New feature or request. The comments are a great place to exchange ideas about the enhancement and how it could be implemented.
 * `question `- Issues that are best asked in the [ndau Telegram Community](https://t.me/ndau_community).
 * `need-info` - Issues that lack information to be confirmed or worked on. These will be closed after 7 days of inactivity.
+* `documentation` - Improvements or additions to documentation.
+* `duplicate` - This issue or pull request already exists.
+* `wontfix` - Issues that will not be worked on.
 
 ## Bug Reports
 A bug is a _demonstrable problem_ that is caused by code in the repository. Good bug reports are extremely helpful for our developers who maintain this project.
